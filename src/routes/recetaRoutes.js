@@ -1,4 +1,3 @@
-// src/routes/recetaRoutes.js
 
 import { Router } from 'express';
 import {
@@ -13,10 +12,6 @@ import {
 const router = Router();
 
 
-// ==========================================
-// GET /api/recetas
-// Obtener todas las recetas
-// ==========================================
 router.get('/', async (req, res) => {
 
     try {
@@ -47,10 +42,6 @@ router.get('/', async (req, res) => {
 });
 
 
-// ==========================================
-// GET /api/recetas/:id
-// Obtener receta por ID
-// ==========================================
 router.get('/:id', async (req, res) => {
 
     try {
@@ -95,10 +86,6 @@ router.get('/:id', async (req, res) => {
 });
 
 
-// ==========================================
-// POST /api/recetas
-// Crear nueva receta
-// ==========================================
 router.post('/', async (req, res) => {
 
     try {
@@ -145,10 +132,6 @@ router.post('/', async (req, res) => {
 });
 
 
-// ==========================================
-// PUT /api/recetas/:id
-// Actualizar receta
-// ==========================================
 router.put('/:id', async (req, res) => {
 
     try {
@@ -160,10 +143,7 @@ router.put('/:id', async (req, res) => {
 
         if (receta) {
 
-            /*
-            receta.update(datosActualizar)
-            Actualiza el registro
-            */
+
             const recetaActualizada = await receta.update(datosActualizar);
 
             if (categoriasIds) {
@@ -201,10 +181,6 @@ router.put('/:id', async (req, res) => {
 });
 
 
-// ==========================================
-// DELETE /api/recetas/:id
-// Eliminar receta
-// ==========================================
 router.delete('/:id', async (req, res) => {
 
     try {
