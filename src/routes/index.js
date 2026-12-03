@@ -1,11 +1,9 @@
-const express = require('express');
-const router = express.Router();
-const recetaController = require('../controllers/recetaController');
+import { Router } from 'express';
+import recetaRoutes from './recetaRoutes.js';
 
-router.post('/', recetaController.crearReceta);
-router.get('/', recetaController.obtenerRecetas);
-router.get('/:id', recetaController.obtenerRecetaPorId);
-router.put('/:id', recetaController.actualizarReceta);
-router.delete('/:id', recetaController.eliminarReceta);
+const router = Router();
 
-module.exports = router;
+// Rutas de la API
+router.use('/recetas', recetaRoutes);
+
+export default router;
