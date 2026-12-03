@@ -1,14 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const recetaController = require('../controllers/recetaController');
 
-import { Router } from 'express';
+router.post('/', recetaController.crearReceta);
+router.get('/', recetaController.obtenerRecetas);
+router.get('/:id', recetaController.obtenerRecetaPorId);
+router.put('/:id', recetaController.actualizarReceta);
+router.delete('/:id', recetaController.eliminarReceta);
 
-import pacienteRoutes from './pacienteRoutes.js';
-// ... aqui importaríamos routers de otros modelos
-
-/*
-Indexaremos todos los routers individuales en uno global y declararemos el url estático donde se ubicará cada uno.
-*/
-const router = Router(); 
-
-router.use('/pacientes', pacienteRoutes);
-
-export default router;
+module.exports = router;
