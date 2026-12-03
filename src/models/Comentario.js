@@ -1,6 +1,5 @@
-
 import { DataTypes } from 'sequelize';
-import { sequelize } from '../config/database';
+import sequelize from '../config/database.js';
 
 const Comentario = sequelize.define('Comentario', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },

@@ -19,3 +19,6 @@ Cada receta se compone de una lista de Ingredientes necesarios y una secuencia d
 
 Los usuarios pueden valorar las recetas que han probado mediante una Calificación, asignando un puntaje (ej: de 1 a 5 estrellas). También pueden dejar Comentarios escritos en las recetas, expresando su opinión o haciendo preguntas. Tanto las calificaciones como los comentarios están asociados al usuario que los emite y a la receta correspondiente, y tienen una fecha de publicación.
 Además, los usuarios pueden crear Listas de Compras personalizadas. Una lista de compras tiene un nombre (ej: "Compra semanal", "Ingredientes Torta") y pertenece a un usuario. El usuario puede agregar ingredientes a su lista, especificando la cantidad y unidad que necesita comprar. Estos ingredientes pueden provenir de una o varias recetas o ser añadidos manualmente.
+
+
+git@github.com:fefontana/issrc_2026_dsw2_final_recetas-cocina.git

@@ -49,16 +49,7 @@ ListaCompras.belongsToMany(Ingrediente, { through: ListaIngrediente });
 Ingrediente.belongsToMany(ListaCompras, { through: ListaIngrediente });
 
 export {
-  Usuario,
-  Receta,
-  Categoria,
-  TipoCocina,
-  Ingrediente,
-  RecetaIngrediente,
-  PasoPreparacion,
-  Calificacion,
-  Comentario,
-  ListaCompras,
-  ListaIngrediente
-
+  Usuario, Receta, Categoria, TipoCocina, Ingrediente,
+  RecetaIngrediente, PasoPreparacion, Calificacion, Comentario,
+  ListaCompras, ListaIngrediente
 };

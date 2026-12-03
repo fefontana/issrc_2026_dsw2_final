@@ -1,5 +1,5 @@
 import { DataTypes } from 'sequelize';
-import { sequelize } from '../config/database';
+import sequelize from '../config/database.js';
 
 const Calificacion = sequelize.define('Calificacion', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
@@ -7,5 +7,4 @@ const Calificacion = sequelize.define('Calificacion', {
   fecha: { type: DataTypes.DATE, defaultValue: DataTypes.NOW }
 });
 
-export default  Calificacion;
-
+export default Calificacion;

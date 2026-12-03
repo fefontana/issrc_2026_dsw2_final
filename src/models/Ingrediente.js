@@ -1,8 +1,5 @@
 import { DataTypes } from 'sequelize';
-import { sequelize } from '../config/database';
-
-const { DataTypes } = require('sequelize');
-const sequelize = require('../config/database');
+import sequelize from '../config/database.js';
 
 const Ingrediente = sequelize.define('Ingrediente', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },

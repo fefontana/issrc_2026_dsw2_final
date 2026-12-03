@@ -1,3 +1,4 @@
+// src/config/database.js
 import { Sequelize } from 'sequelize';
 import 'dotenv/config';
 
@@ -12,13 +13,13 @@ export const sequelize = new Sequelize(
   }
 );
 
-// Función asíncrona para testear la salud de la conexión
 export const testConnection = async () => {
   try {
     await sequelize.authenticate();
-    console.log('✅ Base de datos lista.');
+    console.log('✅ Conexión a la base de datos establecida correctamente.');
   } catch (error) {
-    console.error('❌ Error crítico:', error.message);
-    process.exit(1); // Detenemos la app si no hay DB
+    console.error('❌ Error al conectar con la base de datos:', error);
   }
 };
+
+export default sequelize;
