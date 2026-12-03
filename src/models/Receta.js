@@ -10,4 +10,4 @@ const Receta = sequelize.define('Receta', {
   dificultad: { type: DataTypes.ENUM('fácil', 'medio', 'difícil'), allowNull: false }
 });
 
-module.exports = Receta;
+export default Receta;

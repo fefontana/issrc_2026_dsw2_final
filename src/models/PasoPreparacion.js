@@ -9,4 +9,4 @@ const PasoPreparacion = sequelize.define('PasoPreparacion', {
   instruccion: { type: DataTypes.TEXT, allowNull: false }
 });
 
-module.exports = PasoPreparacion;
+export default PasoPreparacion;

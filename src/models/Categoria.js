@@ -5,4 +5,5 @@ const Categoria = sequelize.define('Categoria', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
   nombre: { type: DataTypes.STRING, allowNull: false, unique: true }
 });
-module.exports = Categoria;
+
+export default Categoria;

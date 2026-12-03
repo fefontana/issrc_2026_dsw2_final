@@ -1,5 +1,6 @@
 
-
+import { DataTypes } from 'sequelize';
+import { sequelize } from '../config/database';
 
 const Comentario = sequelize.define('Comentario', {
   id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
@@ -7,3 +8,4 @@ const Comentario = sequelize.define('Comentario', {
   fecha: { type: DataTypes.DATE, defaultValue: DataTypes.NOW }
 });
 
+export default Comentario;
